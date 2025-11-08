@@ -1,0 +1,487 @@
+/* Медиа запросы к странице index.htnl */
+
+@media (max-width: 1400px) {
+
+    .header-container {
+        flex-wrap: wrap;
+        column-gap: 25px;
+        row-gap: 10px;
+        padding-top: 15px;
+        margin-bottom: 20px;
+    }
+
+    .header-menu {
+        order: 1;
+        flex-basis: 100%;
+    }
+
+    .header-menu-list {
+        justify-content: space-between;
+    }
+
+    .header-input {
+        width: 350px;
+    }
+
+    .banner {
+        padding-top: 25px;
+    }
+
+    .banner-body {
+        display: block;
+    }
+
+    .category-sections {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .newsletter__input {
+        width: 250px;
+    }
+
+    .newsletter__button {
+        width: 250px;
+    }
+
+    .footer__content {
+        column-gap: 50px;
+        row-gap: 35px;
+    }
+
+
+}
+
+@media (max-width: 992px) {
+
+    .header-container {
+        column-gap: 10px;
+        padding-inline: 20px;
+        margin-bottom: 50px;
+    }
+
+    .header-input {
+        width: 250px;
+    }
+
+    .new-arrivials-grid {
+        row-gap: 15px;
+        column-gap: 32px;
+        justify-content: space-around;
+    }
+
+    .top-selling-grid {
+        row-gap: 15px;
+        column-gap: 32px;
+        justify-content: space-around;
+    }
+
+    .reviews__section {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 15px;
+    }
+
+    .newsletter__title {
+        font-size: 32px;
+    }
+
+    .footer {
+        height: 550px;
+    }
+
+    .footer__content {
+        row-gap: 35px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .header-input {
+        width: 220px;
+    }
+
+    .header-search,
+    .header-actions {
+        order: 2;
+    }
+
+    .banner-info {
+        max-width: 100%;
+    }
+
+    .banner-button {
+        width: 100%;
+    }
+
+    .banner-statistics {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .banner-statistics-number {
+        font-size: 24px;
+    }
+
+    .banner-statistics-item:not(:last-child)::after {
+        content: none;
+    }
+
+    .banner-image {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .banner-people-image {
+        width: 500px;
+        height: 450px;
+    }
+
+    .banner-image::before {
+        width: 44px;
+        height: 44px;
+        top: 170px;
+        left: 50px;
+    }
+
+    .banner-image::after {
+        width: 76px;
+        height: 76px;
+        left: 350px;
+        top: 80px;
+    }
+
+    .banner-brends {
+        height: 150px;
+    }
+
+    .banner-brends-container {
+        flex-wrap: wrap;
+    }
+
+    .category-container {
+        margin-top: 40px;
+        padding: 25px;
+    }
+
+    .category-casual-title,
+    .category-formal-title,
+    .category-party-title,
+    .category-gym-title {
+        left: 20px;
+        top: 20px;
+
+    }
+
+    .reviews__title {
+        padding-top: 40px;
+        padding-bottom: 20px;
+    }
+
+    .newsletter {
+        padding-block: 40px;
+    }
+
+    .newsletter__title {
+        margin-bottom: 35px;
+    }
+
+    .newsletter__container {
+        display: block;
+        height: 320px;
+    }
+
+    .newsletter__input {
+        width: 100%;
+    }
+
+    .newsletter__button {
+        width: 100%;
+    }
+
+    .footer {
+        /* height: 800px; */
+        font-size: 14px;
+        padding-inline: 10px;
+    }
+
+    .footer__content {
+        column-gap: 10px;
+        row-gap: 35px;
+    }
+
+
+}
+
+@media (max-width: 480px) {
+
+    .banner-statistics-label {
+        font-size: 14px;
+    }
+
+    .banner-people-image {
+        width: 450px;
+        height: 350px;
+    }
+
+    .banner-image::before {
+        width: 44px;
+        height: 44px;
+        top: 150px;
+        left: 30px;
+    }
+
+    .banner-image::after {
+        width: 76px;
+        height: 76px;
+        left: 30px;
+        top: 50px;
+    }
+
+    .banner-brends svg {
+        width: auto;
+        height: 25px;
+    }
+
+    .newsletter__container {
+        height: 350px;
+    }
+
+    .reviews__section {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        row-gap: 15px;
+    }
+}
+
+@media (max-width: 432px) {
+    .footer {
+        height: auto;
+    }
+}
+
+/* Медиа запросы к странице product.htnl */
+
+@media (max-width: 1400px) {
+
+    .product-details__main-image {
+        width: 400px;
+        height: 400px;
+    }
+
+    .product-details__thumbnail {
+        width: 110px;
+        height: 120px;
+    }
+
+    .product-details__title {
+        font-size: 30px;
+    }
+
+    .product-details__price {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 1125px) {
+
+    .product-details__card {
+        column-gap: 10px;
+    }
+
+    .product-details__gallery {
+        display: block;
+        max-width: 100%;
+    }
+
+    .product-details__main-image {
+        width: 358px;
+        height: 390px;
+    }
+
+    .product-details__thumbnails {
+        display: flex;
+        margin-top: 15px;
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 15px;
+    }
+
+
+}
+
+
+@media (max-width: 992px) {
+    .product-details__card {
+        display: block;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .product-details__add-to-cart {
+        padding-inline: 80px;
+    }
+
+    .product-details__quantity {
+        padding-inline: 12px;
+        gap: 10px;
+    }
+
+    .reviews__list {
+        grid-template-columns: 1fr;
+        max-height: calc();
+    }
+}
+
+@media (max-width: 480px) {
+
+    .product-details__main-image {
+        width: 310px;
+    }
+
+    .product-details__thumbnails {
+        gap: 5px;
+    }
+
+    .product-details__thumbnail {
+        width: 100px;
+    }
+
+    .product-details__title {
+        font-size: 24px;
+    }
+
+    .product-details__sizes {
+        text-wrap: nowrap;
+        gap: 8px;
+    }
+
+    .product-details__size {
+        font-size: 14px;
+        padding-inline: 15px;
+    }
+
+    .product-details__add-to-cart {
+        padding-inline: 50px;
+    }
+
+    .product-tabs__button {
+        font-size: 16px;
+    }
+
+    .reviews__filter {
+        padding-inline: 15px;
+    }
+
+    .reviews__button {
+        padding-inline: 10px;
+    }
+}
+
+/* Медиа запросы к странице cart.html */
+
+@media (max-width: 1200px) {
+    .cart__content {
+        flex-direction: column;
+        row-gap: 15px;
+    }
+
+    .cart__items {
+        max-width: 100%;
+    }
+
+    .cart__summary {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .cart-item__name {
+        font-size: 14px;
+    }
+
+    .cart-item__quantity {
+        position: absolute;
+        height: 31px;
+        left: -90px;
+        top: 80px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .cart__items {
+        padding: 10px 10px;
+    }
+
+    .cart-item {
+        column-gap: 4px;
+    }
+
+    .cart-item__image-picture {
+        width: 100px;
+        height: 100px;
+    }
+
+    .cart-item__price {
+        font-size: 20px;
+    }
+
+    .cart-item__remove-button {
+        position: absolute;
+    }
+
+    .cart-item__quantity {
+        left: -120px;
+        top: 70px;
+    }
+
+    .cart__summary-promo-button {
+        width: 88px;
+    }
+}
+
+/* Медиа запросы к странице catalog.html  */
+
+@media (max-width: 1200px) {
+    .products__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 992px) {
+
+    .product-image {
+        width: 170px;
+        height: 170px;
+    }
+
+    .product-card {
+        width: 170px;
+    }
+
+    .product-title {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .products__grid {
+        column-gap: 10px;
+    }
+
+    .pagination__page:nth-child(4),
+    .pagination__page:nth-child(5) {
+        display: none;
+    }
+
+    .pagination__pages::after {
+        content: "...";
+        padding: 8px 4px;
+        color: #666;
+    }
+
+}

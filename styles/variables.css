@@ -1,0 +1,23 @@
+:root {
+    --color-dark: #000;
+    --color-light: #FFF;
+    --color-gray1: #F0EEED;
+    --color-gray2: #F2F0F1;
+    --color-gray3: #F0F0F0;
+    --color-gray4: rgb(187, 187, 187);
+    --color-gray5:  #666666;
+
+    --border-radius1: 20px;
+    --border-radius2: 40px;
+    --border-radius3: 62px;
+
+    --font-family-base: 'Satoshi', 'sans-serif';
+    --font-family-accent: 'IntegralCF', 'sans-serif';
+
+    --input-height: 48px;
+
+    --container-width: 1440px;
+    --container-padding-x: 15px;
+
+    --transition-duration: 0.2s;
+}

@@ -1,0 +1,32 @@
+.top-selling-grid {
+    padding-block: 50px;
+    display: flex;
+    justify-content: space-between;
+    column-gap: 20px;
+    flex-wrap: wrap;
+}
+
+.top-selling-title {
+    font-family: var(--font-family-accent);
+    font-size: 48px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+}
+
+
+.top-selling-button {
+    width: 218px;
+    height: 52px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    border: 2px solid var(--color-gray2);
+    background-color: var(--color-light);
+    border-radius: var(--border-radius3);
+
+    &:hover {
+        color: var(--color-light);
+        background-color: var(--color-dark);
+    }
+}

@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP.CO</title>
+    <link rel="stylesheet" href="/styles/index.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-container container">
+            <a class="header-logo" href="/" alt="logo">
+                <img class="header-logo-image" src="images/logo.png" alt="Shop.co logo" width="160" height="22"
+                    loading="lazy" />
+            </a>
+            <nav class="header-menu">
+                <ul class="header-menu-list">
+                    <li class="header-menu-item">
+                        <a href="./catalog.html" class="header-menu-link is-active">Shop</a>
+                    </li>
+                    <li class="header-menu-item">
+                        <a href="./catalog.html" class="header-menu-link">On Sale</a>
+                    </li>
+                    <li class="header-menu-item">
+                        <a href="./catalog.html" class="header-menu-link">New Arrivials</a>
+                    </li>
+                    <li class="header-menu-item">
+                        <a href="./catalog.html" class="header-menu-link">Brands</a>
+                    </li>
+                </ul>
+            </nav>
+            <form class="header-search" action="/search" method="GET" role="search">
+                <div class="header-wrapper">
+                    <button class="header-button button" type="button">
+                        <svg width="24" height="24" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M20.7959 19.2041L16.3437 14.75C17.6787 13.0104 18.3019 10.8282 18.087 8.64607C17.8722 6.4639 16.8353 4.44516 15.1867 2.99937C13.5382 1.55357 11.4014 0.788988 9.20984 0.860713C7.01829 0.932437 4.93607 1.8351 3.38558 3.38559C1.83509 4.93608 0.932429 7.0183 0.860705 9.20985C0.78898 11.4014 1.55356 13.5382 2.99936 15.1867C4.44515 16.8353 6.46389 17.8722 8.64606 18.087C10.8282 18.3019 13.0104 17.6787 14.75 16.3438L19.2059 20.8006C19.3106 20.9053 19.4348 20.9883 19.5715 21.0449C19.7083 21.1016 19.8548 21.1307 20.0028 21.1307C20.1508 21.1307 20.2973 21.1016 20.4341 21.0449C20.5708 20.9883 20.695 20.9053 20.7997 20.8006C20.9043 20.696 20.9873 20.5717 21.044 20.435C21.1006 20.2983 21.1298 20.1517 21.1298 20.0037C21.1298 19.8558 21.1006 19.7092 21.044 19.5725C20.9873 19.4358 20.9043 19.3115 20.7997 19.2069L20.7959 19.2041ZM3.12499 9.5C3.12499 8.23915 3.49888 7.0066 4.19938 5.95824C4.89987 4.90988 5.89551 4.09278 7.06039 3.61027C8.22527 3.12776 9.50707 3.00151 10.7437 3.2475C11.9803 3.49348 13.1162 4.10064 14.0078 4.9922C14.8994 5.88376 15.5065 7.01967 15.7525 8.2563C15.9985 9.49293 15.8722 10.7747 15.3897 11.9396C14.9072 13.1045 14.0901 14.1001 13.0418 14.8006C11.9934 15.5011 10.7608 15.875 9.49999 15.875C7.80977 15.8733 6.18927 15.2011 4.99411 14.0059C3.79894 12.8107 3.12673 11.1902 3.12499 9.5Z"
+                                fill="black" fill-opacity="0.4" />
+                        </svg>
+                    </button>
+                    <input class="header-input input" type="text" placeholder="Search for products...">
+                </div>
+            </form>
+            <div class="header-actions">
+                <button class="header-purchases-button button">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M9.375 20.25C9.375 20.6208 9.26503 20.9834 9.05901 21.2917C8.85298 21.6 8.56014 21.8404 8.21753 21.9823C7.87492 22.1242 7.49792 22.1613 7.1342 22.089C6.77049 22.0166 6.4364 21.838 6.17417 21.5758C5.91195 21.3136 5.73337 20.9795 5.66103 20.6158C5.58868 20.2521 5.62581 19.8751 5.76773 19.5325C5.90964 19.1899 6.14996 18.897 6.45831 18.691C6.76665 18.485 7.12916 18.375 7.5 18.375C7.99728 18.375 8.47419 18.5725 8.82582 18.9242C9.17746 19.2758 9.375 19.7527 9.375 20.25ZM17.25 18.375C16.8792 18.375 16.5166 18.485 16.2083 18.691C15.9 18.897 15.6596 19.1899 15.5177 19.5325C15.3758 19.8751 15.3387 20.2521 15.411 20.6158C15.4834 20.9795 15.662 21.3136 15.9242 21.5758C16.1864 21.838 16.5205 22.0166 16.8842 22.089C17.2479 22.1613 17.6249 22.1242 17.9675 21.9823C18.3101 21.8404 18.603 21.6 18.809 21.2917C19.015 20.9834 19.125 20.6208 19.125 20.25C19.125 19.7527 18.9275 19.2758 18.5758 18.9242C18.2242 18.5725 17.7473 18.375 17.25 18.375ZM22.0753 7.08094L19.5169 15.3966C19.3535 15.9343 19.0211 16.4051 18.569 16.739C18.1169 17.0729 17.5692 17.2521 17.0072 17.25H7.77469C7.2046 17.2482 6.65046 17.0616 6.1953 16.7183C5.74015 16.3751 5.40848 15.8936 5.25 15.3459L2.04469 4.125H1.125C0.826631 4.125 0.540483 4.00647 0.329505 3.7955C0.118526 3.58452 0 3.29837 0 3C0 2.70163 0.118526 2.41548 0.329505 2.2045C0.540483 1.99353 0.826631 1.875 1.125 1.875H2.32687C2.73407 1.87626 3.12988 2.00951 3.45493 2.25478C3.77998 2.50004 4.01674 2.84409 4.12969 3.23531L4.81312 5.625H21C21.1761 5.62499 21.3497 5.6663 21.5069 5.74561C21.664 5.82492 21.8004 5.94001 21.905 6.08164C22.0096 6.22326 22.0795 6.38746 22.1091 6.56102C22.1387 6.73458 22.1271 6.91266 22.0753 7.08094ZM19.4766 7.875H5.45531L7.41375 14.7281C7.43617 14.8065 7.48354 14.8755 7.54867 14.9245C7.6138 14.9736 7.69315 15.0001 7.77469 15H17.0072C17.0874 15.0002 17.1656 14.9746 17.2303 14.927C17.2949 14.8794 17.3426 14.8123 17.3662 14.7356L19.4766 7.875Z"
+                            fill="black" />
+                    </svg>
+                </button>
+                <button class="header-profile-button button">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M12 1.875C9.99747 1.875 8.0399 2.46882 6.37486 3.58137C4.70981 4.69392 3.41206 6.27523 2.64572 8.12533C1.87939 9.97543 1.67888 12.0112 2.06955 13.9753C2.46023 15.9393 3.42454 17.7435 4.84055 19.1595C6.25656 20.5755 8.06066 21.5398 10.0247 21.9305C11.9888 22.3211 14.0246 22.1206 15.8747 21.3543C17.7248 20.5879 19.3061 19.2902 20.4186 17.6251C21.5312 15.9601 22.125 14.0025 22.125 12C22.122 9.3156 21.0543 6.74199 19.1562 4.84383C17.258 2.94567 14.6844 1.87798 12 1.875ZM7.45969 18.4284C7.98195 17.7143 8.66528 17.1335 9.45418 16.7331C10.2431 16.3327 11.1153 16.124 12 16.124C12.8847 16.124 13.7569 16.3327 14.5458 16.7331C15.3347 17.1335 16.0181 17.7143 16.5403 18.4284C15.2134 19.3695 13.6268 19.875 12 19.875C10.3732 19.875 8.78665 19.3695 7.45969 18.4284ZM9.375 11.25C9.375 10.7308 9.52896 10.2233 9.8174 9.79163C10.1058 9.35995 10.5158 9.0235 10.9955 8.82482C11.4751 8.62614 12.0029 8.57415 12.5121 8.67544C13.0213 8.77672 13.489 9.02673 13.8562 9.39384C14.2233 9.76096 14.4733 10.2287 14.5746 10.7379C14.6759 11.2471 14.6239 11.7749 14.4252 12.2545C14.2265 12.7342 13.8901 13.1442 13.4584 13.4326C13.0267 13.721 12.5192 13.875 12 13.875C11.3038 13.875 10.6361 13.5984 10.1438 13.1062C9.65157 12.6139 9.375 11.9462 9.375 11.25ZM18.1875 16.8694C17.4583 15.9419 16.5289 15.1914 15.4688 14.6737C16.1444 13.9896 16.6026 13.1208 16.7858 12.1769C16.9689 11.2329 16.8688 10.2558 16.498 9.36861C16.1273 8.4814 15.5024 7.72364 14.702 7.19068C13.9017 6.65771 12.9616 6.37334 12 6.37334C11.0384 6.37334 10.0983 6.65771 9.29797 7.19068C8.49762 7.72364 7.87275 8.4814 7.50198 9.36861C7.13121 10.2558 7.0311 11.2329 7.21424 12.1769C7.39739 13.1208 7.85561 13.9896 8.53125 14.6737C7.4711 15.1914 6.54168 15.9419 5.8125 16.8694C4.89661 15.7083 4.32614 14.3129 4.1664 12.8427C4.00665 11.3725 4.2641 9.88711 4.90925 8.55644C5.55441 7.22578 6.5612 6.10366 7.81439 5.31855C9.06757 4.53343 10.5165 4.11703 11.9953 4.11703C13.4741 4.11703 14.9231 4.53343 16.1762 5.31855C17.4294 6.10366 18.4362 7.22578 19.0814 8.55644C19.7265 9.88711 19.984 11.3725 19.8242 12.8427C19.6645 14.3129 19.094 15.7083 18.1781 16.8694H18.1875Z"
+                            fill="black" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+    </header>
+    <main class="content">
+        <section class="product-details container">
+            <div class="product-details__card">
+                <div class="product-details__gallery">
+                    <img class="product-details__main-image" src="./images/product-image-main.png"
+                        alt="T-SHIRT WITH TAPE DETAILS" width="444" height="530">
+                    <div class="product-details__thumbnails">
+                        <img class="product-details__thumbnail" src="./images/product-image-trumbnail1.png"
+                            alt="Product thumbnail 1" width="152" height="167">
+                        <img class="product-details__thumbnail" src="./images/product-image-trumbnail2.png"
+                            alt="Product thumbnail 2" width="152" height="167">
+                        <img class="product-details__thumbnail" src="./images/product-image-trumbnail3.png"
+                            alt="Product thumbnail 3" width="152" height="167">
+                    </div>
+                </div>
+                <div class="product-details__info">
+                    <div class="product-details__header">
+                        <h1 class="product-details__title">One Life Graphic T-shirt</h1>
+                        <div class="product-details__rating">4,5/5</div>
+                        <div class="product-details__price">
+                            <span class="product-details__current-price">$120</span>
+                            <s class="product-details__old-price">$150</s>
+                        </div>
+                        <p class="product-details__description">This graphic t-shirt which is perfect for any occasion.
+                            Crafted from a soft and breathable fabric, it offers superior comfort and style.</p>
+                    </div>
+                    <div class="product-details__options">
+                        <div class="product-details__option">
+                            <span class="product-details__option-label">Select Colors:</span>
+                            <div class="product-details__colors">
+                                <button class="product-details__color product-details__color--selected"></button>
+                                <button class="product-details__color"></button>
+                                <button class="product-details__color"></button>
+                            </div>
+                        </div>
+                        <div class="product-details__option">
+                            <label class="product-details__option-label">Choose size:</label>
+                            <div class="product-details__sizes">
+                                <button class="product-details__size">Small</button>
+                                <button class="product-details__size product-details__size--selected">Medium</button>
+                                <button class="product-details__size">Large</button>
+                                <button class="product-details__size">X-Large</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-details__actions">
+                        <div class="product-details__quantity">
+                            <button class="product-details__quantity-button"><svg width="24" height="24"
+                                    viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M21.375 12C21.375 12.2984 21.2565 12.5845 21.0455 12.7955C20.8345 13.0065 20.5484 13.125 20.25 13.125H3.75C3.45163 13.125 3.16548 13.0065 2.9545 12.7955C2.74353 12.5845 2.625 12.2984 2.625 12C2.625 11.7016 2.74353 11.4155 2.9545 11.2045C3.16548 10.9935 3.45163 10.875 3.75 10.875H20.25C20.5484 10.875 20.8345 10.9935 21.0455 11.2045C21.2565 11.4155 21.375 11.7016 21.375 12Z"
+                                        fill="black" />
+                                </svg></button>
+                            <span class="product-details__quantity-value" aria-live="polite">1</span>
+                            <button class="product-details__quantity-button"><svg width="16" height="16"
+                                    viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M15.625 7.8125C15.625 8.06114 15.5262 8.2996 15.3504 8.47541C15.1746 8.65123 14.9361 8.75 14.6875 8.75H8.75V14.6875C8.75 14.9361 8.65123 15.1746 8.47541 15.3504C8.2996 15.5262 8.06114 15.625 7.8125 15.625C7.56386 15.625 7.3254 15.5262 7.14959 15.3504C6.97377 15.1746 6.875 14.9361 6.875 14.6875V8.75H0.9375C0.68886 8.75 0.450403 8.65123 0.274587 8.47541C0.0987721 8.2996 0 8.06114 0 7.8125C0 7.56386 0.0987721 7.3254 0.274587 7.14959C0.450403 6.97377 0.68886 6.875 0.9375 6.875H6.875V0.9375C6.875 0.68886 6.97377 0.450403 7.14959 0.274587C7.3254 0.0987721 7.56386 0 7.8125 0C8.06114 0 8.2996 0.0987721 8.47541 0.274587C8.65123 0.450403 8.75 0.68886 8.75 0.9375V6.875H14.6875C14.9361 6.875 15.1746 6.97377 15.3504 7.14959C15.5262 7.3254 15.625 7.56386 15.625 7.8125Z"
+                                        fill="black" />
+                                </svg></button>
+                        </div>
+                        <button class="product-details__add-to-cart button button--primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="product-tabs container">
+            <div class="product-tabs__navigation">
+                <button class="product-tabs__button product-tabs__button--active" data-tab="details">Product
+                    Details</button>
+                <button class="product-tabs__button" data-tab="reviews">Rating & Reviews</button>
+                <button class="product-tabs__button" data-tab="faqs">FAQs</button>
+            </div>
+            <div class="product-tabs__content">
+                <div class="product-tabs__pane" id="details">
+                    <div class="product-specifications">
+                        <h3 class="product-specifications__title">Product Specifications</h3>
+                        <div class="product-specifications__grid">
+                            <div class="product-specifications__column">
+                                <div class="product-specifications__item">
+                                    <span class="product-specifications__label">Material Composition:</span>
+                                </div>
+                                <div class="product-specifications__item">
+                                    <span class="product-specifications__label">Care Instructions:</span>
+                                </div>
+                                <div class="product-specifications__item">
+                                    <span class="product-specifications__label">Fill Type:</span>
+                                </div>
+                                <div class="product-specifications__item">
+                                    <span class="product-specifications__label">Pattern:</span>
+                                </div>
+                            </div>
+                            <div class="product-specifications__column">
+                                <div class="product-specifications__item">
+                                    <span class="product-specifications__value">100% Cotton</span>
+                                </div>
+                                <div class="product-specifications__item">
+                                    <span class="product-specifications__value">Machine wash cold</span>
+                                </div>
+                                <div class="product-specifications__item">
+                                    <span class="product-specifications__value">Hollow Fiber</span>
+                                </div>
+                                <div class="product-specifications__item">
+                                    <span class="product-specifications__value">Geometric</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-tabs__pane--active" id="reviews">
+                    <div class="reviews">
+                        <div class="reviews__header">
+                            <h3 class="reviews__header-title"> All reviews <span class="reviews__rating-count">(128
+                                    reviews)</span>
+                            </h3>
+                            <div class="reviews__controls">
+                                <select class="reviews__filter">
+                                    <option value="newest">Latest</option>
+                                    <option value="oldest">Oldest</option>
+                                </select>
+                                <button class="reviews__button reviews__button--write button">Write a Review</button>
+                            </div>
+                        </div>
+                        <div class="reviews__list">
+                            <article class="review-card">
+                                <div class="review-card__rating">
+                                    <div class="review-card__stars"><svg width="23" height="21" viewBox="0 0 23 21"
+                                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                        <svg width="23" height="21" viewBox="0 0 23 21" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                        <svg width="23" height="21" viewBox="0 0 23 21" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                        <svg width="23" height="21" viewBox="0 0 23 21" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                        <svg width="23" height="21" viewBox="0 0 23 21" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="review-card__user"><span class="review-card__author">Sarah M.</span>
+                                </div>
+                                <div class="review-card__content">
+                                    <p class="review-card__text">"I'm blown away by the quality and style of the
+                                        clothes I
+                                        received
+                                        from Shop.co. From casual wear to elegant dresses, every piece I've bought
+                                        has exceeded
+                                        my expectations.”</p>
+                                </div>
+                                <div class="review-card__date">
+                                    <p class="review-card__date-posted">Posted on August 14, 2025</p>
+                                </div>
+                            </article>
+                            <article class="review-card">
+                                <div class="review-card__rating">
+                                    <div class="review-card__stars"><svg width="23" height="21" viewBox="0 0 23 21"
+                                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                        <svg width="23" height="21" viewBox="0 0 23 21" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                        <svg width="23" height="21" viewBox="0 0 23 21" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                        <svg width="23" height="21" viewBox="0 0 23 21" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                        <svg width="23" height="21" viewBox="0 0 23 21" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="review-card__user"><span class="review-card__author">Sarah M.</span>
+                                </div>
+                                <div class="review-card__content">
+                                    <p class="review-card__text">"I'm blown away by the quality and style of the
+                                        clothes I
+                                        received
+                                        from Shop.co. From casual wear to elegant dresses, every piece I've bought
+                                        has exceeded
+                                        my expectations.”</p>
+                                </div>
+                                <div class="review-card__date">
+                                    <p class="review-card__date-posted">Posted on August 14, 2025</p>
+                                </div>
+                            </article>
+                            <article class="review-card">
+                                <div class="review-card__rating">
+                                    <div class="review-card__stars"><svg width="23" height="21" viewBox="0 0 23 21"
+                                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                        <svg width="23" height="21" viewBox="0 0 23 21" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                        <svg width="23" height="21" viewBox="0 0 23 21" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                        <svg width="23" height="21" viewBox="0 0 23 21" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                        <svg width="23" height="21" viewBox="0 0 23 21" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="review-card__user"><span class="review-card__author">Sarah M.</span>
+                                </div>
+                                <div class="review-card__content">
+                                    <p class="review-card__text">"I'm blown away by the quality and style of the
+                                        clothes I
+                                        received
+                                        from Shop.co. From casual wear to elegant dresses, every piece I've bought
+                                        has exceeded
+                                        my expectations.”</p>
+                                </div>
+                                <div class="review-card__date">
+                                    <p class="review-card__date-posted">Posted on August 14, 2025</p>
+                                </div>
+                            </article>
+                            <article class="review-card">
+                                <div class="review-card__rating">
+                                    <div class="review-card__stars"><svg width="23" height="21" viewBox="0 0 23 21"
+                                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                        <svg width="23" height="21" viewBox="0 0 23 21" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                        <svg width="23" height="21" viewBox="0 0 23 21" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                        <svg width="23" height="21" viewBox="0 0 23 21" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                        <svg width="23" height="21" viewBox="0 0 23 21" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M11.3553 0L14.5537 6.8872L22.0922 7.80085L16.5305 12.971L17.9911 20.4229L11.3553 16.731L4.71946 20.4229L6.18005 12.971L0.618313 7.80085L8.1568 6.8872L11.3553 0Z"
+                                                fill="#FFC633" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="review-card__user"><span class="review-card__author">Sarah M.</span>
+                                </div>
+                                <div class="review-card__content">
+                                    <p class="review-card__text">"I'm blown away by the quality and style of the
+                                        clothes I
+                                        received
+                                        from Shop.co. From casual wear to elegant dresses, every piece I've bought
+                                        has exceeded
+                                        my expectations.”</p>
+                                </div>
+                                <div class="review-card__date">
+                                    <p class="review-card__date-posted">Posted on August 14, 2025</p>
+                                </div>
+                            </article>
+
+                        </div>
+                        <button class="reviews__show-more-button button">
+                            Load More Reviews
+                        </button>
+                    </div>
+                </div>
+                <div class="product-tabs__pane" id="faqs">
+                    <div class="faq">
+                        <h3 class="faq__title">Frequently Asked Questions</h3>
+                        <div class="faq__list">
+                            <div class="faq__item">
+                                <details class="faq__details">
+                                    <summary class="faq__question">What is the return policy?</summary>
+                                    <div class="faq__answer">
+                                        <p class="faq__text">We offer a 30-day return policy for all unused items in
+                                            original packaging.</p>
+                                    </div>
+                                </details>
+                            </div>
+                            <div class="faq__item">
+                                <details class="faq__details">
+                                    <summary class="faq__question">How long does shipping take?</summary>
+                                    <div class="faq__answer">
+                                        <p class="faq__text">Standard shipping takes 3-5 business days, express shipping
+                                            1-2 business days.</p>
+                                    </div>
+                                </details>
+                            </div>
+                            <div class="faq__item">
+                                <details class="faq__details">
+                                    <summary class="faq__question">Do you offer international shipping?</summary>
+                                    <div class="faq__answer">
+                                        <p class="faq__text">Yes, we ship to over 50 countries worldwide.</p>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer__container container">
+            <div class="footer__content">
+                <div class="footer__block footer__brand">
+                    <div class="footer__logo">
+                        <img src="/images/logo.png" alt="Company Logo" class="logo">
+                    </div>
+                    <p class="footer__description">
+                        We have clothes that suits your style and which you’re proud to wear. From women to men.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="12" height="10" viewBox="0 0 12 10" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M11.2071 1.9831C10.7881 2.16933 10.3458 2.28573 9.88023 2.35557C10.3458 2.07622 10.7183 1.63392 10.8812 1.0985C10.4389 1.35457 9.95006 1.5408 9.41465 1.6572C8.99562 1.2149 8.39037 0.935547 7.73856 0.935547C6.48149 0.935547 5.45721 1.95982 5.45721 3.21689C5.45721 3.40312 5.48049 3.56608 5.52705 3.72903C3.64145 3.63591 1.94208 2.72803 0.801411 1.33129C0.615178 1.68048 0.498783 2.05294 0.498783 2.47196C0.498783 3.26345 0.894527 3.96182 1.52306 4.38084C1.1506 4.35756 0.801411 4.26445 0.475504 4.10149V4.12477C0.475504 5.24216 1.26699 6.17333 2.31455 6.38284C2.12831 6.42939 1.9188 6.45267 1.70929 6.45267C1.56962 6.45267 1.40666 6.42939 1.26699 6.40612C1.56962 7.314 2.40766 7.98909 3.40866 7.98909C2.61717 8.59434 1.63945 8.96681 0.56862 8.96681C0.382388 8.96681 0.196156 8.96681 0.0332031 8.94353C1.05748 9.59534 2.24471 9.96781 3.54833 9.96781C7.76184 9.96781 10.0665 6.47595 10.0665 3.44968C10.0665 3.35656 10.0665 3.24017 10.0665 3.14705C10.5088 2.84443 10.9045 2.44868 11.2071 1.9831Z"
+                                    fill="black" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="8" height="13" viewBox="0 0 8 13" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M2.70873 12.3038V6.75026H0.839844V4.58594H2.70873V2.98981C2.70873 1.13752 3.84005 0.128906 5.49242 0.128906C6.28392 0.128906 6.96418 0.187836 7.16243 0.214175V2.14993L6.01642 2.15045C5.11776 2.15045 4.94376 2.57748 4.94376 3.20411V4.58594H7.08697L6.80791 6.75026H4.94376V12.3038H2.70873Z"
+                                    fill="white" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M7.00076 1.44721C8.80947 1.44721 9.02366 1.45398 9.73818 1.48656C10.1678 1.49182 10.5933 1.5707 10.9962 1.71979C11.2884 1.83248 11.5538 2.00511 11.7753 2.22656C11.9967 2.44802 12.1694 2.71339 12.282 3.00559C12.4311 3.40853 12.51 3.83406 12.5153 4.26366C12.5475 4.97817 12.5546 5.19237 12.5546 7.00108C12.5546 8.80979 12.5479 9.02398 12.5153 9.7385C12.51 10.1681 12.4311 10.5936 12.282 10.9966C12.1694 11.2888 11.9967 11.5541 11.7753 11.7756C11.5538 11.997 11.2884 12.1697 10.9962 12.2824C10.5933 12.4315 10.1678 12.5103 9.73818 12.5156C9.02398 12.5479 8.80979 12.5549 7.00076 12.5549C5.19172 12.5549 4.97753 12.5482 4.26334 12.5156C3.83373 12.5103 3.40821 12.4315 3.00527 12.2824C2.71307 12.1697 2.44769 11.997 2.22624 11.7756C2.00479 11.5541 1.83216 11.2888 1.71947 10.9966C1.57038 10.5936 1.4915 10.1681 1.48624 9.7385C1.45398 9.02398 1.44689 8.80979 1.44689 7.00108C1.44689 5.19237 1.45366 4.97817 1.48624 4.26366C1.4915 3.83406 1.57038 3.40853 1.71947 3.00559C1.83216 2.71339 2.00479 2.44802 2.22624 2.22656C2.44769 2.00511 2.71307 1.83248 3.00527 1.71979C3.40821 1.5707 3.83373 1.49182 4.26334 1.48656C4.97785 1.4543 5.19205 1.44721 7.00076 1.44721ZM7.00076 0.226562C5.16205 0.226562 4.93043 0.234304 4.20785 0.267208C3.64561 0.278391 3.08934 0.384847 2.56269 0.582046C2.11092 0.752261 1.70172 1.019 1.36366 1.36366C1.01869 1.70184 0.751722 2.11127 0.581401 2.56334C0.384201 3.08998 0.277746 3.64625 0.266563 4.2085C0.234304 4.93043 0.226562 5.16205 0.226562 7.00076C0.226562 8.83946 0.234304 9.07108 0.267208 9.79366C0.278391 10.3559 0.384847 10.9122 0.582046 11.4388C0.752178 11.8908 1.01892 12.3002 1.36366 12.6385C1.70191 12.9832 2.11133 13.25 2.56334 13.4201C3.08998 13.6173 3.64626 13.7238 4.2085 13.7349C4.93108 13.7672 5.16172 13.7756 7.0014 13.7756C8.84108 13.7756 9.07172 13.7679 9.7943 13.7349C10.3565 13.7238 10.9128 13.6173 11.4395 13.4201C11.8893 13.2457 12.2978 12.9794 12.6389 12.6381C12.98 12.2968 13.246 11.8882 13.4201 11.4382C13.6173 10.9115 13.7238 10.3553 13.735 9.79301C13.7672 9.07108 13.775 8.83946 13.775 7.00076C13.775 5.16205 13.7672 4.93043 13.7343 4.20785C13.7231 3.64561 13.6167 3.08934 13.4195 2.56269C13.2493 2.11068 12.9826 1.70126 12.6379 1.36301C12.2996 1.01828 11.8902 0.751533 11.4382 0.581401C10.9115 0.384201 10.3553 0.277746 9.79301 0.266563C9.07108 0.234304 8.83947 0.226562 7.00076 0.226562Z"
+                                    fill="black" />
+                                <path
+                                    d="M7.00215 3.52344C6.31413 3.52344 5.64155 3.72746 5.06948 4.10971C4.49741 4.49195 4.05154 5.03525 3.78824 5.6709C3.52494 6.30655 3.45605 7.00601 3.59028 7.68081C3.72451 8.35561 4.05582 8.97546 4.54233 9.46197C5.02884 9.94847 5.64868 10.2798 6.32349 10.414C6.99829 10.5482 7.69774 10.4794 8.33339 10.2161C8.96904 9.95276 9.51234 9.50689 9.89459 8.93481C10.2768 8.36274 10.4809 7.69017 10.4809 7.00215C10.4809 6.07954 10.1144 5.19471 9.46197 4.54233C8.80958 3.88994 7.92476 3.52344 7.00215 3.52344ZM7.00215 9.26021C6.55555 9.26021 6.11897 9.12778 5.74764 8.87966C5.3763 8.63154 5.08688 8.27888 4.91597 7.86627C4.74506 7.45366 4.70034 6.99964 4.78747 6.56162C4.8746 6.1236 5.08966 5.72125 5.40546 5.40545C5.72125 5.08966 6.1236 4.8746 6.56162 4.78747C6.99964 4.70034 7.45367 4.74506 7.86627 4.91597C8.27888 5.08687 8.63154 5.3763 8.87966 5.74763C9.12778 6.11897 9.26021 6.55554 9.26021 7.00215C9.26021 7.60102 9.02231 8.17537 8.59884 8.59884C8.17537 9.02231 7.60102 9.26021 7.00215 9.26021Z"
+                                    fill="black" />
+                                <path
+                                    d="M10.6176 4.19807C11.0665 4.19807 11.4305 3.83412 11.4305 3.38517C11.4305 2.93621 11.0665 2.57227 10.6176 2.57227C10.1686 2.57227 9.80469 2.93621 9.80469 3.38517C9.80469 3.83412 10.1686 4.19807 10.6176 4.19807Z"
+                                    fill="black" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            <svg width="14" height="13" viewBox="0 0 14 13" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M6.60685 0.226562C3.01591 0.226562 0.126953 3.11552 0.126953 6.70646C0.126953 9.56841 1.98992 11.9984 4.55488 12.8624C4.87888 12.9164 4.98688 12.7274 4.98688 12.5384C4.98688 12.3764 4.98688 11.9714 4.98688 11.4314C3.1779 11.8364 2.79991 10.5674 2.79991 10.5674C2.50291 9.81141 2.07092 9.62241 2.07092 9.62241C1.47693 9.21742 2.12492 9.21742 2.12492 9.21742C2.77291 9.27142 3.1239 9.89241 3.1239 9.89241C3.6909 10.8914 4.63588 10.5944 5.01387 10.4324C5.06787 10.0004 5.22987 9.73041 5.41887 9.56841C3.98789 9.40642 2.47592 8.83942 2.47592 6.35546C2.47592 5.65347 2.71891 5.05948 3.1509 4.62749C3.09691 4.46549 2.85391 3.8175 3.2049 2.89952C3.2049 2.89952 3.74489 2.73752 4.98688 3.57451C5.49987 3.43951 6.06686 3.35851 6.60685 3.35851C7.14684 3.35851 7.71383 3.43951 8.22682 3.57451C9.4688 2.73752 10.0088 2.89952 10.0088 2.89952C10.3598 3.79051 10.1438 4.43849 10.0628 4.62749C10.4678 5.08648 10.7378 5.65347 10.7378 6.35546C10.7378 8.83942 9.22581 9.37942 7.76783 9.54141C8.01083 9.73041 8.19982 10.1354 8.19982 10.7294C8.19982 11.5934 8.19982 12.2954 8.19982 12.5114C8.19982 12.6734 8.30782 12.8894 8.65882 12.8354C11.2238 11.9984 13.0867 9.56841 13.0867 6.70646C13.0867 3.11552 10.1978 0.226562 6.60685 0.226562Z"
+                                    fill="black" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer__block footer__company">
+                    <h3 class="footer__title">COMPANY</h3>
+                    <ul class="footer__links">
+                        <li><a href="/about" class="footer__link">About</a></li>
+                        <li><a href="/features" class="footer__link">Features</a></li>
+                        <li><a href="/works" class="footer__link">Works</a></li>
+                        <li><a href="/career" class="footer__link">Career</a></li>
+                    </ul>
+                </div>
+                <div class="footer__block footer__help">
+                    <h3 class="footer__title">HELP</h3>
+                    <ul class="footer__links">
+                        <li><a href="/support" class="footer__link">Customer Support</a></li>
+                        <li><a href="/delivery" class="footer__link">Delivery Details</a></li>
+                        <li><a href="/terms" class="footer__link">Terms & Conditions</a></li>
+                        <li><a href="/policy" class="footer__link">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer__block footer__faq">
+                    <h3 class="footer__title">FAQ</h3>
+                    <ul class="footer__links">
+                        <li><a href="/account" class="footer__link">Account</a></li>
+                        <li><a href="/manage" class="footer__link">Manage Deliveries</a></li>
+                        <li><a href="/orders" class="footer__link">Orders</a></li>
+                        <li><a href="/payments" class="footer__link">Payments</a></li>
+                    </ul>
+                </div>
+                <div class="footer__block footer__resources">
+                    <h3 class="footer__title">RESOURCES</h3>
+                    <ul class="footer__links">
+                        <li><a href="/ebooks" class="footer__link">Free eBooks</a></li>
+                        <li><a href="/tutorial" class="footer__link">Development Tutorial</a></li>
+                        <li><a href="/blog" class="footer__link">How to - Blog</a></li>
+                        <li><a href="/youtube" class="footer__link">YouTube Playlist</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer__copyright">
+            <div class="footer__copyright-container container">
+                <p class="copyright__text">Shop.co © 2000-2025, All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

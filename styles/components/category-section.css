@@ -1,0 +1,66 @@
+.category-container {
+    margin: 0 auto;
+    margin-top: 80px;
+    padding: 65px;
+    border-radius: var(--border-radius2);
+    background-color: var(--color-gray3);
+}
+
+.category-clothes-title {
+    font-size: 48px;
+    font-weight: 700;
+    font-family: var(--font-family-accent);
+    text-align: center;
+}
+
+.category-sections {
+    padding-top: 65px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.category-casual,
+.category-formal,
+.category-party,
+.category-gym {
+    height: 289px;
+    display: flex;
+    justify-content: end;
+    position: relative;
+    border-radius: var(--border-radius1);
+    background-color: var(--color-light);
+}
+
+.category-formal,
+.category-party {
+    grid-column: span 2;
+}
+
+.category-casual-title,
+.category-formal-title,
+.category-party-title,
+.category-gym-title {
+    font-family: var(--font-family-base);
+    font-weight: 700;
+    font-size: 36px;
+    position: absolute;
+    left: 80px;
+    top: 60px;
+
+}
+
+.category-casual-background,
+.category-formal-background,
+.category-party-background,
+.category-gym-background {
+    max-width: 100%;
+    height: auto;
+    overflow: hidden;
+    border-radius: var(--border-radius1);
+    object-fit: cover;
+}
+
+.category-formal-background {
+    border-radius: var(--border-radius1);
+}

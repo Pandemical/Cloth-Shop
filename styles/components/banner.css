@@ -1,0 +1,122 @@
+.banner {
+    padding-top: 80px;
+    background-color: var(--color-gray2);
+}
+
+.banner-body {
+    display: flex;
+    justify-content: space-between;
+}
+
+.banner-info {
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.banner-title {
+    font-family: var(--font-family-accent);
+    font-weight: 700;
+    font-size: clamp(36px, 5vw, 64px);
+    line-height: 100%;
+}
+
+.banner-text {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 137%;
+    color: #616060;
+}
+
+.banner-button {
+    width: 210px;
+    height: 52px;
+    justify-content: center;
+    border-radius: 62px;
+    color: var(--color-light);
+    border: 1px solid var(--color-dark);
+    background-color: var(--color-dark);
+
+    &:hover {
+        color: var(--color-dark);
+        background-color: transparent;
+    }
+}
+
+.banner-statistics {
+    display: flex;
+    justify-content: space-between;
+    column-gap: 65px;
+}
+
+.banner-statistics-item {
+    height: 80px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.banner-statistics-item:not(:last-child)::after {
+    content: "";
+    width: 1px;
+    height: 76px;
+    background-color: gray;
+    position: absolute;
+    left: 175px;
+    top: 8px;
+}
+
+.banner-statistics-number {
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.banner-statistics-label {
+    white-space: nowrap;
+}
+
+
+.banner-image {
+    position: relative;
+    display: flex;
+}
+
+.banner-image::before {
+    content: "";
+    width: 56px;
+    height: 56px;
+    position: absolute;
+    top: 350px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-image: url(/icons/star-icon.svg);
+}
+
+.banner-image::after {
+    content: "";
+    width: 104px;
+    height: 104px;
+    position: absolute;
+    top: 100px;
+    left: 565px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-image: url(/icons/star-icon.svg);
+}
+
+.banner-brends {
+    height: 122px;
+    background-color: var(--color-dark);
+}
+
+.banner-brends-container {
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.banner-brends svg * {
+    fill: var(--color-light);
+}

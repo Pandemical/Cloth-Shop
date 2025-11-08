@@ -1,0 +1,35 @@
+.reviews__title {
+    padding-top: 80px;
+    padding-bottom: 40px;
+    font-size: 48px;
+    font-weight: 700;
+    font-family: var(--font-family-accent);
+}
+
+.reviews__section {
+    display: flex;
+    column-gap: 20px;
+}
+
+.review-card {
+    height: auto;
+    padding: 28px 32px;
+    border: 2px solid var(--color-gray3);
+    border-radius: var(--border-radius1);
+}
+
+.review-card__user {
+    margin-block: 15px;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 110%;
+}
+
+.review-card__date {
+    margin-top: 30px;
+}
+
+.reviews__show-more-button {
+    display: flex;
+    justify-content: center;
+}

@@ -1,0 +1,49 @@
+.newsletter {
+    padding-block: 80px;
+}
+
+.newsletter__container {
+    height: 180px;
+    padding: 36px 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: var(--border-radius1);
+    background-color: var(--color-dark);
+}
+
+.newsletter__title {
+    max-width: 550px;
+    font-family: var(--font-family-accent);
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 112%;
+    color: var(--color-light);
+}
+
+.newsletter__form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.newsletter__input {
+    width: 350px;
+    height: 48px;
+    border-radius: 62px;
+    padding-left: 25px;
+    border: none;
+    outline: none;
+}
+
+.newsletter__button {
+    width: 350px;
+    height: 46px;
+    border-radius: 62px;
+    border: 1px solid var(--color-light);
+
+    &:hover {
+        color: var(--color-light);
+        background: transparent;
+    }
+}

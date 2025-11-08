@@ -1,0 +1,40 @@
+.product-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.product-title {
+    font-weight: 700;
+    font-size: 20px;
+    color: var(--color-dark);
+}
+
+.product-image {
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.product-amount {
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.product-rating {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    &::before {
+        display: inline-flex;
+        content: "";
+        width: 20px;
+        height: 20px;
+        background-image: url(../../icons/yellow-star-icon.svg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+    }
+}
