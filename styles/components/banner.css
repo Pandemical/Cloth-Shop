@@ -37,7 +37,7 @@
     color: var(--color-light);
     border: 1px solid var(--color-dark);
     background-color: var(--color-dark);
-
+    text-decoration: none;
     &:hover {
         color: var(--color-dark);
         background-color: transparent;
@@ -80,6 +80,7 @@
 .banner-image {
     position: relative;
     display: flex;
+    justify-content: center;
 }
 
 .banner-image::before {
@@ -88,9 +89,10 @@
     height: 56px;
     position: absolute;
     top: 350px;
+    left: 0px;
     background-repeat: no-repeat;
     background-size: contain;
-    background-image: url(/icons/star-icon.svg);
+    background-image: url(../../icons/star-icon.svg);
 }
 
 .banner-image::after {
@@ -99,10 +101,10 @@
     height: 104px;
     position: absolute;
     top: 100px;
-    left: 565px;
+    left: 465px;
     background-repeat: no-repeat;
     background-size: contain;
-    background-image: url(/icons/star-icon.svg);
+    background-image: url(../../icons/star-icon.svg);
 }
 
 .banner-brends {

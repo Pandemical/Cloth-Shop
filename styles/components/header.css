@@ -10,9 +10,23 @@
     flex-shrink: 0;
 }
 
+.header__overlay .is-active {
+    position: fixed;
+    width: 100%;
+    background-color: var(--color-gray3);
+}
+
 .header-menu-list {
     display: flex;
     column-gap: 24px;
+}
+
+.header__burger-button {
+    display: none;
+    align-items: center;
+    background: none;
+    cursor: pointer;
+    z-index: 1;
 }
 
 .header-menu-item {
@@ -64,15 +78,23 @@
     column-gap: 14px;
 }
 
-
-.header-profile-button {
-    display: inline-flex;
-    align-items: center;
-    background: none;
-    border: none;
-}
-
 .header-purchases-button {
     background: none;
     border: none;
+    position: relative;
+}
+
+.header-purchases-badge {
+    position: absolute;
+    display: flex;
+    width: 15px;
+    height: 15px;
+    font-size: 12px;
+    left: 13px;
+    top: 0px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 62px;
+    color: var(--color-light);
+    background-color: var(--color-dark);
 }

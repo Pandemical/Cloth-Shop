@@ -1,0 +1,142 @@
+{products: [
+        {id:'1',title:'Classic Cotton T-Shirt',rating: 4.5,price: 24.99
+        },
+        {id:'2',title:'Blue Skinny Jeans',rating: 4.2,price: 59.99
+        },
+        {id:'3',title:'Hooded Sweatshirt',rating: 3.8,price: 45.5
+        },
+        {id:'4',title:'Black Cocktail Dress',rating: 4.7,price: 89.99
+        },
+        {id:'5',title:'Denim Jacket',rating: 4.1,price: 75
+        },
+        {id:'6',title:'Pleated Midi Skirt',rating: 4.4,price: 42.99
+        },
+        {id:'7',title:'Wool Sweater',rating: 4.6,price: 65
+        },
+        {id:'8',title:'Classic Trousers',rating: 4.3,price: 55.5
+        },
+        {id:'9',title:'Sports Sneakers',rating: 4.9,price: 120
+        },
+        {id:'10',title:'Winter Coat',rating: 4.7,price: 149.99
+        },
+        {id:'11',title:'Leather Boots',rating: 4.8,price: 130
+        },
+        {id:'12',title:'Casual Polo Shirt',rating: 4.2,price: 29.99
+        },
+        {id:'13',title:'Slim Fit Shorts',rating: 4.1,price: 34.5
+        },
+        {id:'14',title:'Sport Leggings',rating: 4.6,price: 27.99
+        },
+        {id:'15',title:'Classic Blazer',rating: 4.7,price: 99.99
+        },
+        {id:'16',title:'White Sneakers',rating: 4.8,price: 110
+        },
+        {id:'17',title:'Running Shoes',rating: 4.5,price: 89.99
+        },
+        {id:'18',title:'Graphic Tee',rating: 3.9,price: 19.99
+        },
+        {id:'19',title:'Linen Shirt',rating: 4.3,price: 39.99
+        },
+        {id:'20',title:'Cargo Pants',rating: 4.4,price: 49.99
+        },
+        {id:'21',title:'Knitted Cardigan',rating: 4.6,price: 58.99
+        },
+        {id:'22',title:'Puffer Jacket',rating: 4.8,price: 140
+        },
+        {id:'23',title:'High Heels',rating: 4.2,price: 75.5
+        },
+        {id:'24',title:'Ankle Boots',rating: 4.5,price: 89.99
+        },
+        {id:'25',title:'Silk Blouse',rating: 4.7,price: 55
+        },
+        {id:'26',title:'Yoga Pants',rating: 4.8,price: 32.99
+        },
+        {id:'27',title:'Long Sleeve Shirt',rating: 4.1,price: 29.99
+        },
+        {id:'28',title:'Oversized Hoodie',rating: 4.6,price: 49.99
+        },
+        {id:'29',title:'Baseball Jacket',rating: 4.4,price: 79.99
+        },
+        {id:'30',title:'Sports Bra',rating: 4.7,price: 24.99
+        },
+        {id:'31',title:'Beach Sandals',rating: 4,price: 15.99
+        },
+        {id:'32',title:'Trench Coat',rating: 4.8,price: 135
+        },
+        {id:'33',title:'V-Neck Sweater',rating: 4.3,price: 40.5
+        },
+        {id:'34',title:'Floral Dress',rating: 4.5,price: 67.99
+        },
+        {id:'35',title:'Rain Jacket',rating: 4.6,price: 92.49
+        },
+        {id:'36',title:'Leather Belt',rating: 4.2,price: 18.99
+        },
+        {id:'37',title:'Cotton Shorts',rating: 3.9,price: 22.99
+        },
+        {id:'38',title:'Striped Shirt',rating: 4.1,price: 35.99
+        },
+        {id:'39',title:'Warm Beanie',rating: 4.9,price: 14.99
+        },
+        {id:'40',title:'Soft Scarf',rating: 4.7,price: 19.99
+        },
+        {id:'41',title:'Vintage Jeans',rating: 4.4,price: 69.99
+        },
+        {id:'42',title:'Turtleneck Sweater',rating: 4.6,price: 52.99
+        },
+        {id:'43',title:'Leather Gloves',rating: 4.8,price: 29.99
+        },
+        {id:'44',title:'Casual Hoodie',rating: 4.3,price: 34.99
+        },
+        {id:'45',title:'Bomber Jacket',rating: 4.7,price: 105
+        },
+        {id:'46',title:'Classic Cap',rating: 4.2,price: 12.99
+        },
+        {id:'47',title:'Sport Socks (Pack of 3)',rating: 4.5,price: 9.99
+        },
+        {id:'48',title:'Denim Shorts',rating: 4.3,price: 27.5
+        },
+        {id:'49',title:'Training Jacket',rating: 4.6,price: 59.99
+        },
+        {id:'50',title:'Fleece Sweatpants',rating: 4.4,price: 39.99
+        }
+    ],categories: [
+        {id:'1',name:'Outerwear'
+        },
+        {id:'2',name:'Dresses & Skirts'
+        },
+        {id:'3',name:'Pants & Jeans'
+        },
+        {id:'4',name:'T-Shirts & Tops'
+        },
+        {id:'5',name:'Sweaters & Hoodies'
+        }
+    ],profile: {name:'fashion-store'
+    },users: [
+        {id:'1',email:'test@example.com',passwordHash:'dGVzdA=='
+        },
+        {id:'2',email:'test2@example.com',passwordHash:'fasdfawrsc31-'
+        },
+        {id:'3e7d3c77-9328-4584-b42a-44c63059964d',email:'asfafdaf',password:''
+        },
+        {id:'ae690f1d-7e1e-479c-8c72-1f41263debfb',email:'sdfasg',password:'~\x07ì'
+        },
+        {id:'096e501c-d5d7-460b-9412-64183b2775ce',email:'dasda',password:'±Ö¬u«'
+        },
+        {id:'34da74be-a70a-4d2e-8570-3f98da6d173c',email:'fdafda',password:'uöu'
+        },
+        {id:'7882c32a-02f9-4f02-b745-c057437206da',email:'fdsafsd',password:'~Æ'
+        },
+        {id:'6496fb60-d333-4242-ac53-d9a82f4c459b',email:'das',password:'u«\x1d±'
+        },
+        {id:'64df800e-47ca-489a-a6c7-e46524f86ab2',email:'dasdasdasddddddddddddddddddddddaddddddddddd',password:'ZGFzZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGFkZGRkZGRkZGRkZA=='
+        },
+        {id:'bd997149-5370-4a59-9bf8-06418767f1f4',email:'dsd',password:'UXdlcnR5MTIz'
+        },
+        {id:'8f6c9d71-4245-450c-af3b-bce785196e7e',email:'qwerty',password:'UXdlcnR5MTIz'
+        },
+        {id:'a65c1d63-bd7c-471b-be34-c7638d6406b7',email:'123',password:'UXdlcnR5MTIz'
+        },
+        {id:'c75e7eec-1352-4160-98e6-b7084bf6f2c3',email:'qwert',password:'UXdlcnQxMjM='
+        }
+    ]
+}

@@ -5,16 +5,17 @@
 }
 
 .catalog__filters {
+    display: none;
     max-width: 300px;
     width: 100%;
     padding: 20px 24px;
     align-self: flex-start;
     border: 1px solid var(--color-gray3);
     border-radius: 20px;
-}
 
-.catalog__filters--hidden {
-    display: none;
+    &.is-active {
+        display: block;
+    }
 }
 
 .filters__title {
@@ -110,6 +111,11 @@
     grid-template-columns: repeat(3, 1fr);
     column-gap: 20px;
     row-gap: 35px;
+    place-items: center;
+}
+
+.product-card__rating {
+    display: flex;
 }
 
 .products__pagination {
@@ -172,13 +178,19 @@
         color: var(--color-dark);
         background-color: var(--color-gray3);
     }
+
+    &.is-active {
+        border-radius: 8px;
+        color: var(--color-dark);
+        background-color: var(--color-gray3);
+    }
 }
 
-.pagination__page--active {
+/* .pagination__page--active {
     border-radius: 8px;
     color: var(--color-dark);
     background-color: var(--color-gray3);
-}
+} */
 
 .products__pagination {
     border-top: 1px solid var(--color-gray3);

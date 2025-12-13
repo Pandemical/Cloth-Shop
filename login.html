@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP.CO</title>
+    <link rel="stylesheet" href="./styles/index.css">
+    <script src="./scripts/main.js" type="module"></script>
+</head>
+
+<body>
+    <main class="content">
+        <h1 class="visually-hidden">Registration</h1>
+        <section class="registration container">
+            <form class="registration__form" id='regForm' action="/login" method="post" novalidate data-js-form-login>
+                <div class="form__logo">
+                    <img class="header-logo-image" src="images/logo.png" alt="Shop.co logo" width="160" height="22"
+                        loading="lazy" />
+                </div>
+                <p class="form__filed">
+                    <label class="field__label" for="login">Login</label>
+                    <input class="filed__input" id="login" name="login" required minlength="3"
+                        aria-errormessage="login-errors" autocomplete="new-username" data-js-form-email>
+                </p>
+                <p class="form__filed">
+                    <label class="field__label" for="login">Password</label>
+                    <input class="filed__input" id="password" name="password" type="password" required minlength="8"
+                        aria-errormessage="password-errors" autocomplete="new-password" data-js-form-password>
+                </p>
+                <span class="field__errors" id="errors" data-js-field-errors></span>
+                <button class="form__button button" type="submit" data-js-form-button>Login</button>
+                <a class="form__login" href="registration.html">You don't have account?</a>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

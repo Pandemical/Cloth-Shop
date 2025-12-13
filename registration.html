@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP.CO</title>
+    <link rel="stylesheet" href="./styles/index.css">
+    <script src="./scripts/main.js" type="module"></script>
+</head>
+
+<body>
+    <main class="content">
+        <h1 class="visually-hidden">Registration</h1>
+        <section class="registration container">
+            <form class="registration__form" id='regForm' action="/registration" method="post" novalidate data-js-form>
+                <div class="form__logo">
+                    <img class="header-logo-image" src="images/logo.png" alt="Shop.co logo" width="160" height="22"
+                        loading="lazy" />
+                </div>
+                <p class="form__filed">
+                    <label class="field__label" for="login">Login</label>
+                    <input class="filed__input" id="login" name="login" aria-errormessage="login-errors"
+                        autocomplete="new-username" minlength="3" required>
+                    <span class="field__errors" id="login-errors" data-js-form-field-errors></span>
+                </p>
+
+                <p class="form__filed">
+                    <label class="field__label" for="password">Password</label>
+                    <input class="filed__input" id="password" name="password" type="password" minlength="8"
+                        maxlength="16" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,16}"
+                        title="The password must be between 8 and 16 characters long, including a number, uppercase letter, and uppercase letter."
+                        aria-errormessage="password-errors" autocomplete="new-password" required data-js-form-password>
+                    <span class="field__errors" id="password-errors" data-js-form-field-errors></span>
+                </p>
+
+                <p class="form__filed">
+                    <label class="field__label" for="confirm-password">Confirm Password</label>
+                    <input class="filed__input" id="confirm-password" name="confirm-password" type="password" title="
+the passwords don't match" aria-errormessage="confirm-password-errors" autocomplete="new-password" minlength="3"
+                        required data-js-form-confirm-password>
+                    <span class="field__errors" id="confirm-password-errors" data-js-form-field-errors></span>
+                </p>
+
+                <div class="form__field checkbox">
+                    <input class="checkbox__control" id="agreement" name="agreement" type="checkbox" required
+                        aria-errormessage="agreement-errors" />
+                    <label class="field__label checkbox__label" for="agreement">Consent to the processing of personal
+                        data</label>
+                    <span class="field__errors" id="agreement-errors" data-js-form-field-errors></span>
+                </div>
+                <button class="form__button button" type="submit" data-js-form-button>Registration</button>
+                <a class="form__login" href="login.html">Do you have account?</a>
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>

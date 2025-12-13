@@ -1,0 +1,72 @@
+.registration {
+    font-size: 20px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.registration__form {
+    max-width: 500px;
+    width: 100%;
+    padding: 25px;
+    border: 1px solid var(--color-dark);
+    border-radius: 30px;
+}
+
+.form__logo {
+    display: flex;
+    justify-content: center;
+}
+.filed__input,
+.form__button {
+    height: 48px;
+    border-radius: 25px;
+
+}
+
+.filed__input {
+    border: 2px solid var(--color-dark);
+    outline: none;
+    padding-left: 20px;
+}
+
+.field__label {
+    padding-left: 20px;
+    padding-bottom: 10px;
+}
+
+.form__filed {
+    display: flex;
+    flex-direction: column;
+    margin-block: 20px;
+}
+
+.field__error {
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+    color: red;
+}
+
+.form__button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-block: 20px;
+
+    color: var(--color-light);
+    background-color: var(--color-dark);
+}
+
+.form__filed:has([required]) .field__label::after {
+  content: "*";
+  padding-inline: 0.25em;
+  color: red;
+}
+
+.form__login {
+    display: flex;
+    justify-content: center;
+    color: #888888;
+}

@@ -8,6 +8,7 @@
     font-weight: 700;
     font-size: 20px;
     color: var(--color-dark);
+    text-decoration: none;
 }
 
 .product-image {
